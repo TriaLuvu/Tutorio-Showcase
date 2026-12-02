@@ -1,0 +1,26 @@
+{
+  "name": "tutorio",
+  "version": "2.0.1",
+  "private": true,
+  "description": "Offline-first PWA for a private tutor (students, lessons, hours, fees).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "firebase": "^10.9.0",
+    "flatpickr": "^4.6.13",
+    "jspdf": "^3.0.2",
+    "jspdf-autotable": "^5.0.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-flatpickr": "^4.0.11",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.0.2",
+    "vite": "^7.1.3"
+  }
+}

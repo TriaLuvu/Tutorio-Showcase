@@ -1,0 +1,43 @@
+{
+  "name": "Tutorio",
+  "short_name": "Tutorio",
+  "id": "/",
+  "start_url": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "fullscreen",
+    "minimal-ui"
+  ],
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "/tutorio-final-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/tutorio-final-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Add Student",
+      "short_name": "Add",
+      "url": "/?action=add",
+      "icons": [
+        {
+          "src": "/tutorio-final-icon.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
